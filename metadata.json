@@ -1,0 +1,6 @@
+{
+  "name": "VisionClick Studio",
+  "description": "Ứng dụng phát hiện hình ảnh và tự động click trên màn hình desktop với công cụ cắt mẫu, vùng quét ROI và xuất script chạy thực tế.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
